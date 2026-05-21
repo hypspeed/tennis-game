@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>クラシックテニスゲーム</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-shell">
+    <header>
+      <h1>クラシックテニス</h1>
+      <p>W / S で左パドルを操作。右パドルは AI が動きます。</p>
+    </header>
+
+    <div class="scoreboard">
+      <div class="score">PLAYER: <span id="leftScore">0</span></div>
+      <div class="score">CPU: <span id="rightScore">0</span></div>
+    </div>
+
+    <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+    <div class="controls">
+      <button id="restartBtn">リスタート</button>
+      <span>最初に 10 点を取った方が勝ち</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
